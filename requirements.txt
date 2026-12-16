@@ -1,0 +1,7 @@
+keras
+tensorflow-cpu
+numpy
+scipy
+pandas
+pydot
+ipython
